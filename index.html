@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Professional surveying services in Musanze District for land, construction, mapping, and cadastral needs."
+    />
+    <title>Musanze Surveying Services</title>
+    <style>
+      :root {
+        --bg: #f4f7fb;
+        --panel: #ffffff;
+        --text: #1f2937;
+        --muted: #6b7280;
+        --primary: #0f766e;
+        --accent: #f59e0b;
+        --border: #e5e7eb;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+        background: linear-gradient(135deg, #f8fafc 0%, var(--bg) 100%);
+        color: var(--text);
+        line-height: 1.6;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      .container {
+        width: min(1120px, calc(100% - 2rem));
+        margin: 0 auto;
+      }
+
+      header {
+        background: rgba(255, 255, 255, 0.95);
+        border-bottom: 1px solid var(--border);
+        position: sticky;
+        top: 0;
+        z-index: 10;
+        backdrop-filter: blur(10px);
+      }
+
+      nav {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 1rem 0;
+      }
+
+      .brand {
+        font-size: 1.2rem;
+        font-weight: 700;
+        color: var(--primary);
+      }
+
+      .nav-links {
+        display: flex;
+        gap: 1.25rem;
+        color: var(--muted);
+      }
+
+      .hero {
+        padding: 4.5rem 0 3rem;
+      }
+
+      .hero-grid {
+        display: grid;
+        grid-template-columns: 1.1fr 0.9fr;
+        gap: 2rem;
+        align-items: center;
+      }
+
+      .hero h1 {
+        font-size: clamp(2rem, 4vw, 3rem);
+        line-height: 1.2;
+        margin: 0 0 1rem;
+      }
+
+      .hero p {
+        font-size: 1.05rem;
+        color: var(--muted);
+        margin-bottom: 1.5rem;
+        max-width: 620px;
+      }
+
+      .hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 1rem;
+      }
+
+      .btn {
+        display: inline-block;
+        padding: 0.8rem 1.2rem;
+        border-radius: 999px;
+        font-weight: 600;
+        transition: transform 0.2s ease, box-shadow 0.2s ease;
+      }
+
+      .btn:hover {
+        transform: translateY(-2px);
+      }
+
+      .btn-primary {
+        background: var(--primary);
+        color: white;
+        box-shadow: 0 10px 25px rgba(15, 118, 110, 0.18);
+      }
+
+      .btn-secondary {
+        background: white;
+        color: var(--primary);
+        border: 1px solid var(--border);
+      }
+
+      .hero-card {
+        background: var(--panel);
+        padding: 1.5rem;
+        border-radius: 1.25rem;
+        box-shadow: 0 20px 45px rgba(15, 23, 42, 0.08);
+        border: 1px solid var(--border);
+      }
+
+      .hero-card ul {
+        list-style: none;
+        padding: 0;
+        margin: 0;
+      }
+
+      .hero-card li {
+        padding: 0.75rem 0;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .hero-card li:last-child {
+        border-bottom: none;
+      }
+
+      .section {
+        padding: 2rem 0 3rem;
+      }
+
+      .section-title {
+        font-size: 1.6rem;
+        margin-bottom: 0.5rem;
+      }
+
+      .section-subtitle {
+        color: var(--muted);
+        margin-bottom: 1.5rem;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 1rem;
+      }
+
+      .card {
+        background: var(--panel);
+        padding: 1.25rem;
+        border-radius: 1rem;
+        border: 1px solid var(--border);
+      }
+
+      .card h3 {
+        margin-top: 0;
+        margin-bottom: 0.5rem;
+        color: var(--primary);
+      }
+
+      .about {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1.25rem;
+        align-items: center;
+      }
+
+      .contact-box {
+        background: var(--panel);
+        padding: 1.5rem;
+        border-radius: 1rem;
+        border: 1px solid var(--border);
+      }
+
+      form {
+        display: grid;
+        gap: 0.8rem;
+        margin-top: 1rem;
+      }
+
+      input,
+      textarea {
+        width: 100%;
+        padding: 0.8rem 0.95rem;
+        border: 1px solid var(--border);
+        border-radius: 0.75rem;
+        font: inherit;
+      }
+
+      footer {
+        padding: 1.5rem 0 2.5rem;
+        color: var(--muted);
+        text-align: center;
+      }
+
+      @media (max-width: 800px) {
+        .hero-grid,
+        .about,
+        .cards {
+          grid-template-columns: 1fr;
+        }
+
+        .nav-links {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <nav>
+          <a class="brand" href="#">Musanze Surveying</a>
+          <div class="nav-links">
+            <a href="#services">Services</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div>
+            <h1>Reliable surveying solutions for land and development in Musanze District.</h1>
+            <p>
+              We provide accurate land surveys, mapping, and property boundary services to support
+              homeowners, developers, and institutions across Musanze.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#contact">Request a Survey</a>
+              <a class="btn btn-secondary" href="tel:+250788000000">Call Now</a>
+            </div>
+          </div>
+          <div class="hero-card">
+            <h3>Why choose us</h3>
+            <ul>
+              <li>✔ Precise boundary and cadastral surveys</li>
+              <li>✔ Fast and professional field measurements</li>
+              <li>✔ Clear reports and digital maps</li>
+              <li>✔ Trusted service for construction and land planning</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="services">
+        <div class="container">
+          <h2 class="section-title">Our surveying services</h2>
+          <p class="section-subtitle">Supporting secure land ownership and smart development.</p>
+          <div class="cards">
+            <article class="card">
+              <h3>Boundary Surveys</h3>
+              <p>Accurate property line demarcation for landowners, disputes, and transfers.</p>
+            </article>
+            <article class="card">
+              <h3>Topographic Surveys</h3>
+              <p>Detailed measurements for roads, drainage, building design, and site planning.</p>
+            </article>
+            <article class="card">
+              <h3>GIS & Mapping</h3>
+              <p>Modern digital mapping solutions for planning, records, and project management.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container about">
+          <div>
+            <h2 class="section-title">About our service</h2>
+            <p class="section-subtitle">
+              We are committed to bringing dependable surveying expertise to Musanze District with a
+              focus on accuracy, transparency, and timely delivery.
+            </p>
+            <p>
+              Whether you are preparing a construction site, registering land, or resolving boundary
+              concerns, our team helps you move forward with confidence.
+            </p>
+          </div>
+          <div class="contact-box">
+            <h3>Service areas</h3>
+            <p>We serve clients in Musanze town, Kinigi, Cyuve, Muhoza, and surrounding areas.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="contact">
+        <div class="container">
+          <h2 class="section-title">Get in touch</h2>
+          <p class="section-subtitle">Contact us for a quote or to schedule an on-site survey.</p>
+          <div class="about">
+            <div class="contact-box">
+              <p><strong>Phone:</strong> +250 788 000 000</p>
+              <p><strong>Email:</strong> info@musanze-surveying.com</p>
+              <p><strong>Location:</strong> Musanze District, Northern Province, Rwanda</p>
+            </div>
+            <div class="contact-box">
+              <h3>Request service</h3>
+              <form>
+                <input type="text" placeholder="Your name" />
+                <input type="email" placeholder="Your email" />
+                <textarea rows="4" placeholder="Tell us about your surveying need"></textarea>
+                <a class="btn btn-primary" href="mailto:info@musanze-surveying.com">Send Inquiry</a>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>© 2026 Musanze Surveying Services. Professional surveying for your land and development needs.</p>
+      </div>
+    </footer>
+  </body>
+</html>
